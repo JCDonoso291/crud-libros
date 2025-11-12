@@ -7,9 +7,14 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependency directories
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local environment
 *.local
 
 # Editor directories and files
@@ -22,3 +27,23 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# Vite cache
+.vite/
+
+# Coverage directory used by testing tools
+coverage
+*.lcov
+
+# Optional npm/yarn/pnpm caches
+.npm
+.yarn/
+.pnpm-store/
+
+# Misc
+*.tsbuildinfo
